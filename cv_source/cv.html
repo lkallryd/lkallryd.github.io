@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<!--
+  Source for the CV PDF (Lars_CV.pdf in the repo root).
+  How to use: edit the text below, then run build_cv.ps1 in this folder to regenerate the PDF.
+  Styled after the earlier moderncv (LaTeX) "casual" CV.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lars Kallryd – CV</title>
+<style>
+  @page { size: A4; margin: 18mm 20mm 16mm 20mm; }
+  :root { --blue: #3873b3; --grey: #8a8a8a; --text: #1a1a1a; --label: 26mm; --gap: 4mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    color: var(--text);
+    font: 10.5pt/1.4 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Header */
+  .head { display: flex; align-items: flex-end; gap: 8mm; border-bottom: 1px solid #b5b5b5; padding-bottom: 2mm; }
+  .head img { width: 28mm; height: 28mm; object-fit: cover; object-position: center 20%; border: 1px solid var(--blue); padding: 1mm; }
+  .head h1 { margin: 0 0 0 auto; font-weight: 300; font-size: 34pt; line-height: 1; }
+  .head h1 .first { color: #a9a9a9; }
+  .head h1 .last { color: #555; }
+  .subtitle { text-align: right; color: var(--grey); font-style: italic; font-size: 15pt; margin: 2mm 0 0; }
+  .quote { text-align: center; color: var(--blue); font-style: italic; margin: 5mm 0 2mm; }
+
+  /* Sections */
+  h2 {
+    display: flex; align-items: center; gap: var(--gap);
+    margin: 5mm 0 1.5mm; color: var(--blue); font-weight: 400; font-size: 14pt;
+    break-after: avoid;
+  }
+  h2::before { content: ""; flex: 0 0 var(--label); height: 2.2mm; background: var(--blue); }
+  .item { display: grid; grid-template-columns: var(--label) 1fr; column-gap: var(--gap); margin: 1.2mm 0; break-inside: avoid; }
+  .item > .k { text-align: right; white-space: nowrap; }
+  .item > .k.i { font-style: italic; }
+  .item .small { font-size: 9.5pt; }
+  .item .right { float: right; font-style: italic; font-size: 9.5pt; }
+  .item ul { margin: 0.8mm 0 1.5mm; padding-left: 4.5mm; }
+  .item ul li { margin: 0.3mm 0; }
+  .item h3 { margin: 1.5mm 0 0; font-size: 10.5pt; font-weight: 600; }
+  .item h3 .when { font-weight: 400; color: var(--grey); }
+  .item a { color: inherit; text-decoration: none; }
+  .page-break { break-before: page; }
+
+  .contact { text-align: right; color: var(--grey); font-size: 9.5pt; line-height: 1.5; margin: 1mm 0 0; }
+  .regards { margin-top: 8mm; }
+</style>
+</head>
+<body>
+
+<header class="head">
+  <img src="../portrait.jpg" alt="Lars Kallryd">
+  <h1><span class="first">Lars</span> <span class="last">Kallryd</span></h1>
+</header>
+<p class="subtitle">CV</p>
+<p class="contact">
+  Bäckegatan 32A – 413 16 Göteborg – Sweden<br>
+  +46 73 805 36 60 &nbsp;•&nbsp; lkallryd@gmail.com &nbsp;•&nbsp; lkallryd.github.io
+</p>
+<p class="quote">Wisdom is to the mind what health is to the body.</p>
+
+<h2>Experience</h2>
+<div class="item">
+  <div class="k">2021–present</div>
+  <div>
+    <b>Performance/Calibration engineer</b>, <i>Volvo Group</i>, Gothenburg.<br>
+    <span class="small">Engine calibration for Volvo Trucks' alternative-fuel engines.</span>
+    <h3>H2 ICE, hydrogen internal combustion engine <span class="when">· 2025–present</span></h3>
+    <ul><li>Calibration of hydrogen internal combustion engines.</li></ul>
+    <h3>Volvo FH LNG, 13 l gas engine, up to 500 hp <span class="when">· 2021–2025</span></h3>
+    <ul><li>Calibration of the 13-litre gas engine for the Volvo FH, running on LNG or bio-LNG.</li></ul>
+  </div>
+</div>
+<div class="item">
+  <div class="k">2017–2021</div>
+  <div>
+    <b>Calibration engineer</b>, <i>Volvo Cars</i>, Gothenburg.<br>
+    <span class="small">Calibrator of the torque model for petrol engines.</span>
+    <h3>VEA Generation 3 LP (197 hp), 2 l four-cylinder <span class="when">· 2020–2021</span></h3>
+    <ul><li>Torque model: data collection in test cells, modelling and analysis.</li></ul>
+    <h3>VEA Generation 3 MP/HP (197/300 hp), 2 l four-cylinder <span class="when">· 2019–2020</span></h3>
+    <ul>
+      <li>Complete data collection in test cells, modelling and analysis.</li>
+      <li>Calibration of VVT set points for optimal fuel consumption.</li>
+      <li>Optimal ignition set points (MBT base map and compensations).</li>
+      <li>Ambient condition compensations: cold climate in Kiruna/Jokkmokk, high temperature in Phoenix, AZ and Upington, South Africa, high altitude in Breckenridge, CO and Pontresina, Switzerland.</li>
+      <li>Engine power certification and drivability work, e.g. torque reductions during gearshifts.</li>
+    </ul>
+    <h3>GEP3, Volvo's 1.5 l three-cylinder petrol engine <span class="when">· 2018</span></h3>
+    <ul>
+      <li>Torque model verification at high temperature and altitude.</li>
+      <li>Certification and test support.</li>
+    </ul>
+  </div>
+</div>
+<div class="item">
+  <div class="k">2016–2017</div>
+  <div><b>Test cell operator</b>, <i>Volvo Cars</i>, Gothenburg.<br><span class="small">Operator of a test cell for petrol engine functional testing.</span></div>
+</div>
+<div class="item">
+  <div class="k">2011–2016</div>
+  <div><b>Machine operator</b>, <i>Volvo Cars</i>, Skövde.<br><span class="small">Summer and winter holiday work as machine operator of cylinder heads for the i5d engine.</span></div>
+</div>
+<div class="item">
+  <div class="k">2010–2011</div>
+  <div><b>Assembly line</b>, <i>Volvo Cars</i>, Skövde.<br><span class="small">External assembly of the DW10c engine.</span></div>
+</div>
+
+<h2 class="page-break">Education</h2>
+<div class="item"><div class="k">2015–2016</div><div><b>M.Sc.</b>, <i>Naval Architecture and Ocean Engineering</i>, Chalmers.</div></div>
+<div class="item"><div class="k">2014–2015</div><div><b>M.Sc.</b>, <i>Naval Architecture and Ocean Engineering</i>, Instituto Superior Técnico (exchange).</div></div>
+<div class="item"><div class="k">2011–2014</div><div><b>B.Sc.</b>, <i>Mechanical Engineering</i>, Chalmers.</div></div>
+<div class="item"><div class="k">2007–2010</div><div><b>Technical upper secondary education</b>, <i>Volvo gymnasium</i>.</div></div>
+
+<h2>Master thesis</h2>
+<div class="item"><div class="k i">Title</div><div>Hybrid propulsion system simulation and control</div></div>
+<div class="item"><div class="k i">Supervisors</div><div>PhD Francesco Baldi, Andrea Coraddu</div></div>
+<div class="item"><div class="k i">Description</div><div>To simulate and optimise the design and control of the hybrid propulsion system (including diesel-electric propulsion and batteries) for tugs.</div></div>
+
+<h2>Bachelor thesis</h2>
+<div class="item"><div class="k i">Title</div><div>Självspelande labyrintspel, Autonomous maze game</div></div>
+<div class="item"><div class="k i">Supervisors</div><div>Prof. Bo Egardt</div></div>
+<div class="item"><div class="k i">Description</div><div>The development of an automated marble maze. A ball is guided through the maze with optical feedback from a camera.</div></div>
+
+<h2>Internships</h2>
+<div class="item"><div class="k i">Volvo Trucks</div><div>Technical team, Ghent, Belgium · 1 month, autumn 2009<br><span class="small">Took calls from Volvo Trucks retailers in the Nordic region and English-speaking countries and translated the problem descriptions into English for the technicians.</span></div></div>
+<div class="item"><div class="k i">Volvo Trucks</div><div>Model workshop, Skövde · 7 weeks, spring 2010<br><span class="small">Maintained the mould models for the 13/16 litre engines. Operated advanced NC mills, machining moulds and special orders for companies outside Volvo Trucks.</span></div></div>
+
+<h2>Languages</h2>
+<div class="item"><div class="k">Swedish</div><div>C2 <span class="right">Native language</span></div></div>
+<div class="item"><div class="k">English</div><div>C2</div></div>
+<div class="item"><div class="k">Spanish</div><div>A2 <span class="right">Studied in upper secondary school</span></div></div>
+<div class="item"><div class="k">Portuguese</div><div>A1 <span class="right">Studied during exchange</span></div></div>
+<div class="item"><div class="k">French</div><div>A1 <span class="right">Evening classes at Folkhögskolan</span></div></div>
+
+<h2>Computer skills</h2>
+<div class="item"><div class="k">Calibration</div><div>ComTest, Orion, AVL IndiCom and Concerto, ETAS INCA and MDA, ATI Vision (full suite), Dewesoft</div></div>
+<div class="item"><div class="k">Coding</div><div>MATLAB, Simulink, Python</div></div>
+<div class="item"><div class="k">CAD</div><div>Catia V5, Autodesk Alias, Rhinoceros 3D</div></div>
+<div class="item"><div class="k">Office</div><div>Microsoft Office, LaTeX</div></div>
+<div class="item"><div class="k">OS</div><div>Microsoft Windows, macOS, Linux</div></div>
+
+
+
+</body>
+</html>
