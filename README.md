@@ -17,8 +17,6 @@ The site is a single hand-written HTML page with its CSS and JavaScript inline. 
 | `achievements_new1.pdf`, `Certificate.pdf` | Documents linked from the site |
 | `mscthesis.pdf`, `bscthesis.pdf` | Master's and bachelor's theses |
 
-The remaining files are left over from earlier versions of the site and are not used by the current page.
-
 ## Preview locally
 
 Open `index.html` in a browser, for example from PowerShell:
