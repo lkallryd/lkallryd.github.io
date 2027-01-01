@@ -22,7 +22,7 @@
 
   /* Header */
   .head { display: flex; align-items: flex-end; gap: 8mm; border-bottom: 1px solid #b5b5b5; padding-bottom: 2mm; }
-  .head img { width: 28mm; height: 28mm; object-fit: cover; object-position: center 20%; border: 1px solid var(--blue); padding: 1mm; }
+  .head img { width: 28mm; height: 28mm; object-fit: cover; object-position: center 55%; border: 1px solid var(--blue); padding: 1mm; }
   .head h1 { margin: 0 0 0 auto; font-weight: 300; font-size: 34pt; line-height: 1; }
   .head h1 .first { color: #a9a9a9; }
   .head h1 .last { color: #555; }
@@ -47,6 +47,9 @@
   .item h3 .when { font-weight: 400; color: var(--grey); }
   .item a { color: inherit; text-decoration: none; }
   .page-break { break-before: page; }
+  /* Tighter second page so the CV stays at two pages */
+  .page-break ~ h2 { margin: 3.4mm 0 1.2mm; }
+  .page-break ~ .item { margin: 1mm 0; }
 
   .contact { text-align: right; color: var(--grey); font-size: 9.5pt; line-height: 1.5; margin: 1mm 0 0; }
   .regards { margin-top: 8mm; }
@@ -141,10 +144,12 @@
 
 <h2>Computer skills</h2>
 <div class="item"><div class="k">Calibration</div><div>ComTest, Orion, AVL IndiCom and Concerto, ETAS INCA and MDA, ATI Vision (full suite), Dewesoft</div></div>
-<div class="item"><div class="k">Coding</div><div>MATLAB, Simulink, Python</div></div>
+<div class="item"><div class="k">Coding</div><div>Python (intermediate), MATLAB, Simulink, Git and GitHub (basic)</div></div>
+<div class="item"><div class="k">AI tools</div><div>Claude Code (advanced)</div></div>
+<div class="item"><div class="k">Electronics</div><div>Arduino and ESP32 (basic)</div></div>
 <div class="item"><div class="k">CAD</div><div>Catia V5, Autodesk Alias, Rhinoceros 3D</div></div>
-<div class="item"><div class="k">Office</div><div>Microsoft Office, LaTeX</div></div>
-<div class="item"><div class="k">OS</div><div>Microsoft Windows, macOS, Linux</div></div>
+<div class="item"><div class="k">Office and OS</div><div>Microsoft Office, LaTeX, Windows, macOS, Linux</div></div>
+<div class="item"><div class="k">Hobby projects</div><div>Built with Claude Code: motion-triggered animated eyes on an ESP32, and a Python tool that plots home sensor data and emails a daily report.</div></div>
 
 
 

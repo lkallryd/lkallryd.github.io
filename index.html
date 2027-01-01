@@ -217,7 +217,10 @@
     .meter { height: 4px; border-radius: 4px; background: var(--line); overflow: hidden; }
     .meter i { display: block; height: 100%; background: var(--ink); border-radius: 4px; }
     .langs .lvl { font: 500 13px/1 var(--font-mono); letter-spacing: 0.06em; text-align: right; }
+    .langs--wide li { grid-template-columns: 140px 1fr 112px; }
+    .skill-note { margin: 16px 0 0; color: var(--muted); font-size: 15px; }
     @media (max-width: 860px) { .skills { grid-template-columns: 1fr; } }
+    @media (max-width: 480px) { .langs--wide li { grid-template-columns: 138px 1fr 104px; gap: 8px; } }
 
     /* Documents */
     .docs { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
@@ -509,7 +512,7 @@
             </div>
             <div class="skill-group" data-reveal>
               <p class="label">Programming &amp; modelling</p>
-              <div class="chips"><span class="chip">MATLAB</span><span class="chip">Simulink</span><span class="chip">Python</span><span class="chip">LaTeX</span></div>
+              <div class="chips"><span class="chip">MATLAB</span><span class="chip">Simulink</span><span class="chip">LaTeX</span></div>
             </div>
             <div class="skill-group" data-reveal>
               <p class="label">CAD</p>
@@ -520,6 +523,7 @@
               <div class="chips"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span><span class="chip">Microsoft Office</span></div>
             </div>
           </div>
+          <div>
           <div class="skill-group" data-reveal>
             <p class="label">Languages · CEFR</p>
             <ul class="langs">
@@ -529,6 +533,17 @@
               <li><span>Portuguese</span><span class="meter" aria-hidden="true"><i style="width:17%"></i></span><span class="lvl">A1</span></li>
               <li><span>French</span><span class="meter" aria-hidden="true"><i style="width:17%"></i></span><span class="lvl">A1</span></li>
             </ul>
+          </div>
+          <div class="skill-group" data-reveal>
+            <p class="label">Coding &amp; AI tools · Level</p>
+            <ul class="langs langs--wide">
+              <li><span>Claude Code</span><span class="meter" aria-hidden="true"><i style="width:100%"></i></span><span class="lvl">Advanced</span></li>
+              <li><span>Python</span><span class="meter" aria-hidden="true"><i style="width:67%"></i></span><span class="lvl">Intermediate</span></li>
+              <li><span>Git &amp; GitHub</span><span class="meter" aria-hidden="true"><i style="width:33%"></i></span><span class="lvl">Basic</span></li>
+              <li><span>Arduino &amp; ESP32</span><span class="meter" aria-hidden="true"><i style="width:33%"></i></span><span class="lvl">Basic</span></li>
+            </ul>
+            <p class="skill-note">Hobby projects, built with Claude Code: motion-triggered animated eyes on an ESP32, and a Python tool that plots home sensor data and emails a daily report.</p>
+          </div>
           </div>
         </div>
       </div>
@@ -568,7 +583,6 @@
         <nav aria-label="Profiles">
           <a href="https://www.linkedin.com/in/lars-kallryd-b0674a120">LinkedIn</a>
           <a href="https://github.com/lkallryd">GitHub</a>
-          <a href="https://www.datacamp.com/profile/lkallryd">DataCamp</a>
         </nav>
       </div>
     </div>
