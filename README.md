@@ -10,7 +10,7 @@ The site is a single hand-written HTML page with its CSS and JavaScript inline. 
 | --- | --- |
 | `index.html` | The whole website: content, styles and scripts |
 | `portrait.jpg` | Portrait used on the site and in the CV |
-| `dtcmp.ico` | Browser tab icon |
+| `favicon.svg` | Browser tab icon |
 | `Lars_CV.pdf` | CV offered for download, generated from `cv_source/` |
 | `cv_source/cv.html` | Source of the PDF CV |
 | `cv_source/build_cv.ps1` | Builds `Lars_CV.pdf` from `cv.html` |
